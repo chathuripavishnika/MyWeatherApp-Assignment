@@ -1,5 +1,5 @@
 
-
+const API_KEY = "481f19f8703afb6cbdc37a1ca9411220";
 
 async function searchweather() {
     let city=document.getElementById("cityInput").value;
