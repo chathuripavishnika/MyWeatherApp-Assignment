@@ -14,8 +14,7 @@ async function searchweather() {
    try{
     message.innerHTML="Loa  ding...",
 
-    let url=;
-
+   let url = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
     let response= await fetch(url);
 
     let deta = await response.json();
